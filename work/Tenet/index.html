@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; frame-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data:; connect-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tenet</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="reading.css"><link rel="stylesheet" href="workspace.css"><link rel="stylesheet" href="library.css"><link rel="stylesheet" href="explore.css"><link rel="stylesheet" href="guide.css"><link rel="stylesheet" href="diary.css"><link rel="stylesheet" href="editor.css">
+<script defer src="art.js"></script><script defer src="sections.js"></script><script defer src="app.js"></script><script defer src="keyboard.js"></script>
+<script defer src="map.js"></script><script defer src="mock.js"></script><script defer src="cloud.js"></script><script defer src="collection.js"></script><script defer src="reading.js"></script><script defer src="workspace.js"></script><script defer src="mapMoves.js"></script><script defer src="changes.js"></script><script defer src="explore.js"></script><script defer src="diary.js"></script><script defer src="guide.js"></script></head>
+<body class="atHome">
+<section id="home" aria-label="Home"></section>
+<div id="libraryTop" role="group" aria-label="Writing tools">
+ <div class="editorNav">
+  <button class="brand" data-act="home" aria-label="Tenet Home" title="Home (⌘0)"><svg viewBox="0 0 42 42" width="38" height="38"><circle cx="21" cy="12" r="7" fill="#d79c49"/><path d="M3 15 Q13 16 21 23 Q29 16 39 15 M4 21 Q13 22 21 29 Q29 22 38 21 M5 27 Q14 29 21 35 Q28 29 37 27" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button id="editorBack" data-act="home">Home <kbd>⌘0</kbd></button>
+  <div id="readingNav">
+   <button data-act="daily" title="Daily lessons (⌘1)" aria-label="Daily lessons (⌘1)"><i data-icon="calendar"></i><kbd>⌘1</kbd></button>
+   <button data-act="explore" title="Explore new lessons (⌘2)" aria-label="Explore new lessons (⌘2)"><i data-icon="compass"></i><kbd>⌘2</kbd></button>
+   <button data-act="map" title="Mind map (⌘M)" aria-label="Mind map (⌘M)"><i data-icon="map"></i><kbd>⌘M</kbd></button>
+  </div>
+ </div>
+ <div class="editorSwitch" role="group" aria-label="Switch notebook">
+  <button data-act="all" title="Lessons (⌘L)"><i data-icon="book"></i>Lessons <kbd>⌘L</kbd></button>
+  <button data-act="diary" title="Today’s diary (⌘J)"><i data-icon="diary"></i>Diary <kbd>⌘J</kbd></button>
+ </div>
+ <div class="editorTools">
+  <button id="editorFind" data-act="find"><i data-icon="search"></i><span>Search</span><kbd>⌘F</kbd></button>
+  <button id="editorNew" class="primary" data-act="new"><i data-icon="plus"></i><span>New lesson</span><span id="draftHint" hidden>Draft</span><kbd>⌘↵</kbd></button>
+ </div>
+</div>
+<section id="library" aria-label="Lesson search">
+  <div id="lessonTabs" class="diaryTabs" role="group" aria-label="Lesson lists">
+    <button data-act="showAll">All lessons</button>
+    <button data-act="stars" title="Starred lessons (⌘5)">Starred</button>
+    <button data-act="trash">Trash</button>
+    <button class="icon" data-act="hideLessons" title="Hide lesson search (Esc)" aria-label="Hide lesson search" data-icon="x"></button>
+  </div>
+  <div id="searchbar" class="diaryFind">
+    <i data-icon="search"></i><input id="search" aria-label="Search lessons" placeholder="Search lessons" spellcheck="false">
+    <button class="icon" hidden data-act="clear" title="Clear search" aria-label="Clear search" data-icon="x"></button>
+    <button id="categoryFilter" data-act="categories" aria-label="Filter by category" title="Filter by category (@ or ⌘G)" aria-controls="lessonCategories" aria-expanded="false"><i data-icon="folder"></i><kbd>@</kbd></button>
+  </div>
+  <div id="appliedCategory" hidden></div>
+  <div id="lessonCategories" hidden>
+    <div class="diaryFind"><i data-icon="folder"></i><input id="categoryQuery" aria-label="Find a category" placeholder="Find a category" spellcheck="false" aria-controls="cats"><button class="icon" data-act="cancelFilter" title="Back to results (Esc)" aria-label="Back to results" data-icon="x"></button></div>
+    <div id="cats" aria-label="Categories"></div>
+    <button id="createFilter" data-act="category"><i data-icon="plus"></i>New category <kbd>⇧⌘N</kbd></button>
+  </div>
+  <div id="selectionBar" hidden></div>
+  <div id="list"></div>
+  <div id="libraryTools">
+    <button id="libraryMap" data-act="map" title="Open mind map (⌘M)"><i data-icon="map"></i>Mind map <kbd>⌘M</kbd></button>
+    <span id="resultCount" aria-live="polite"></span><button id="selectRows" data-act="selectRows" title="Select lessons (Space)"></button><button class="icon" data-act="sort" title="Sort lessons" aria-label="Sort lessons" data-icon="sort"></button></div>
+</section>
+<main>
+  <section id="movePanel" hidden></section>
+  <button id="backMap" hidden data-act="backMap"><i data-icon="back"></i>Back to map<kbd>esc</kbd></button>
+  <div id="page"><div id="bookplate" aria-hidden="true"></div><article class="entryPage"></article></div>
+</main>
+<section id="map" hidden>
+ <div id="mapHeader"><button class="mapHome" data-act="home"><i data-icon="back"></i><span>Home</span> <kbd>0</kbd></button><h2>Mind map</h2><div class="mapSearch"><i data-icon="search"></i><input id="filter" type="search" aria-label="Filter map" placeholder="Find a lesson"></div><button id="moveBranch" data-act="moveBranch" title="Select lessons in this category to move">Select lessons</button>
+ <div id="mapSelect" hidden><span id="markCount" aria-live="polite"></span><button id="markAll" data-act="markAll">Select all</button><button id="markMove" data-act="pickCategory">Move <kbd>⇧M</kbd></button><button data-act="markCancel">Cancel</button></div><button id="groupMode" title="Suggest new categories or names" data-act="aiSuggest"><i data-icon="spark"></i>Category ideas</button><button class="icon" data-act="maphelp" title="About this map" data-icon="info"></button></div>
+ <div id="viewport"><div id="bounds"><div id="tree"></div></div></div>
+ <div id="mapFooter"><span id="legend"></span><button hidden id="aiGroup" data-act="aiSettings"></button><button hidden id="fileIdeas" data-act="fileIdeas"></button><button class="icon" data-act="smaller" data-icon="minus" title="Zoom out"></button><button id="fit" data-act="fit" title="Fit map"></button><button class="icon" data-act="bigger" data-icon="plus" title="Zoom in"></button></div>
+</section>
+<section id="diary" aria-label="Diary" hidden></section>
+<div id="keyBar">
+ <button data-act="shortcuts" title="Keyboard shortcuts"><i data-icon="keys"></i>Shortcuts <kbd>⌘/</kbd></button>
+ <div id="hints"></div><footer></footer>
+</div>
+<div id="menu" hidden></div>
+<section hidden role="dialog" aria-modal="true" tabindex="-1" id="reader"></section>
+<dialog aria-labelledby="modalHeading"></dialog>
+<dialog id="tour" aria-label="Interactive guide"></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

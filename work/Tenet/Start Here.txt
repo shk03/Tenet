@@ -1,0 +1,42 @@
+TENET  /  A personal book of lessons
+
+Getting started on a Mac
+Tenet runs on Apple silicon and Intel Macs. Use macOS 12 or later with
+the latest Safari updates available for your Mac.
+
+1. Drag Tenet.app into Applications and open it from there.
+2. Follow the interactive guide or press Esc to go straight to Home.
+3. On Home, press F to search six fictional examples. Edit one to make it yours,
+   or use Settings → Manage starter lessons to clear untouched examples.
+
+First-open warning
+This copy is locally signed and has not been notarized by Apple. macOS
+may block it. Only proceed if you trust the sender and are confident the
+copy has not been altered. After trying to open it, follow Apple's guidance
+for the individual app in System Settings → Privacy & Security.
+https://support.apple.com/en-us/102445
+
+Everyday shortcuts
+On Home, J starts a new diary entry and L starts a new lesson.
+Shift-L searches lessons. Open Mind map from lesson search or press M.
+Shift-J searches diary entries. Add Command while typing.
+Type @ in an empty lesson search to choose a category.
+While reading, use 1 and 2 to switch views and R to refresh.
+⌘J     Resume today’s latest entry. Press ⌘Return to start another entry.
+⌘L     Open Lessons. Press ⌘Return to start another lesson.
+⌘1     Review daily reminders once you have lessons of your own.
+⌘2     Explore 250 reflections and adopt the ones you like.
+⌘M     See the mind map. Drag lessons between categories.
+⌘F     Search the current view. Press Return to open a lesson.
+⌘0     Return Home.
+⇧⌘T    Reopen the interactive guide from Help.
+⌘/     See all shortcuts.
+
+Your library
+Tenet saves automatically on this Mac in an unencrypted local file.
+Use Settings → Export JSON backup to keep a separate copy. A backup
+includes your diary and Trash. Keep it private.
+
+No account is needed. Smart grouping is optional and off by default.
+Connecting your own OpenAI API key sends lesson information to OpenAI
+for grouping and can incur charges. You can organize everything manually.

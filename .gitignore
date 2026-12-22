@@ -1,0 +1,32 @@
+# Only the app source, public-facing documentation and build layout belong here.
+/*
+!/.gitignore
+!/AGENTS.md
+!/README.md
+!/docs/
+/docs/*
+!/docs/home.png
+!/outputs/
+/outputs/*
+!/outputs/.gitkeep
+!/work/
+/work/*
+!/work/Tenet/
+/work/Tenet/*
+!/work/Tenet/*.m
+!/work/Tenet/*.h
+!/work/Tenet/*.js
+!/work/Tenet/*.css
+!/work/Tenet/index.html
+!/work/Tenet/build.sh
+!/work/Tenet/Info.plist
+!/work/Tenet/Reading.plist
+!/work/Tenet/Tenet.icns
+!/work/Tenet/README.md
+!/work/Tenet/Start Here.txt
+.DS_Store
+*.app/
+*.noindex/
+.env*
+*.json
+*.zip

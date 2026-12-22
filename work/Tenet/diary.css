@@ -1,0 +1,47 @@
+/* A quiet writing page with a week of dates and an optional index. */
+.diaryOpen>main,.diaryOpen>#map,.diaryOpen>#library{display:none}
+.diaryTabs,.diaryFind,.diaryMast,#diaryWeek,#diaryFoot,.diaryDates{display:flex;align-items:center}
+#diary button{font-weight:520;flex-shrink:0}
+.diaryDates>button,.diaryTabs button,#diaryActions>button{padding:9px 12px;font-size:13px;border-radius:9px}
+#diary kbd{font:500 11.5px -apple-system;letter-spacing:0;border:1px solid #53695738;border-radius:5px;padding:2px 5px}
+#diaryWeek{gap:clamp(4px,.75vw,12px);justify-content:center}
+#diaryWeek .icon{width:26px;height:32px}
+#diaryWeek .diaryDay{position:relative;flex-direction:column;gap:4px;padding:8px 0 12px;width:clamp(44px,4.4vw,63px);color:#5d6f5f;border-radius:13px}
+.diaryDay span{font-size:11px;letter-spacing:.5px}
+.diaryDay b{font:550 17px -apple-system;letter-spacing:-.3px}
+#diaryWeek .diaryDay.today{background:#e8ede1}
+#diaryWeek .diaryDay[aria-pressed=true]{color:white;background:var(--green)}
+.diaryDay.filled:after{content:'';position:absolute;bottom:5px;height:4px;width:4px;border-radius:50%;background:#c0853e}
+.diaryDay.filled[aria-pressed=true]:after{background:#f5cf90}
+#diaryActions{display:flex;align-items:center;gap:4px}
+.diaryMast{justify-content:space-between;height:32px;color:#57735e}
+#diaryWeekday{color:#57735e;font-weight:560}
+#diaryActions .icon{width:32px;height:32px;padding:0;color:#778477}
+#diaryActions [data-act="diaryAction:remove"]:hover{color:#943d29;background:#f6e8df}
+#diaryFoot{gap:6px;min-height:26px;overflow:auto;white-space:nowrap;font-size:12px;color:#718073;margin-top:12px}
+#diaryFoot button{padding:5px 9px}
+#diaryFoot span,#diaryFoot button[aria-current=true],.diaryTabs [aria-pressed=true],#editorFind[aria-expanded=true]{background:#e8eee1;color:#345c43}
+#diaryFoot span{padding:5px 9px;border-radius:6px}
+.diaryTabs{gap:6px}
+.diaryTabs button:last-child{margin-left:auto}
+.diaryFind{gap:8px;border-radius:10px;border:1px solid #dedfd6;color:#677968;padding:0 11px;background:var(--paper);min-height:38px;margin:14px 0}
+#diarySearch{min-width:0;flex:1;outline:none}
+.diaryFind:focus-within{border-color:#739474;box-shadow:0 0 0 1px #739474}
+#diaryResults{overflow:auto;min-height:0;padding:4px}
+#diaryResults>p{font-size:14px;line-height:1.6;color:#748175;padding:0 9px}
+#diaryResults button{display:block;width:100%;text-align:left;padding:14px;border-radius:12px;margin-bottom:5px}
+#diaryResults button[aria-current=true]{background:#e6ecdf}
+.diaryResult span{display:flex;align-items:center;justify-content:space-between;color:#48634e;font-size:13px}
+.diaryResult small{color:#758372;font-weight:400}
+.diaryResult div{font:400 16px/1.35 var(--serif);margin-top:7px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+@media(min-width:1051px){#home .homeActions button{gap:10px;padding-inline:clamp(12px,1.5vw,25px);font-size:clamp(14px,1.18vw,17px)}}
+@media(max-width:1050px){
+ #home .homeActions button{gap:7px;padding-inline:10px;font-size:13px;white-space:nowrap}
+ #home .homeActions kbd{font-size:11px;padding:2px 4px}
+ #diaryWeek{gap:3px}
+ #diaryWeek .diaryDay{width:37px}
+ .diaryDates>button{font-size:12px;padding:8px}
+}
+@media(max-height:700px){
+ #diaryWeek .diaryDay{padding:5px 0 10px;gap:3px}
+}

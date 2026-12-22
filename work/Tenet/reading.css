@@ -1,0 +1,90 @@
+/* Two equal reading destinations, always within keyboard reach. */
+#reader kbd,#backMap kbd{font-weight:500;letter-spacing:0;font-size:11.5px}
+
+@media(max-height:739px){
+ .brand{height:36px;font-size:27px}
+}
+/* The map stays live beside the same editor used by the library. */
+body.inspecting{grid-template-columns:minmax(0,1fr) clamp(376px,39vw,680px)}
+.inspecting #bookplate{display:none}
+.inspecting #map{grid-area:1/1}
+.inspecting main{grid-area:1/2;border-left:1px solid var(--line);--pad:clamp(23px,2.4vw,48px)}
+.inspecting #keyBar{grid-column:1/3}
+.inspecting #title{font-size:clamp(29px,2.5vw,39px)}
+.inspecting #principle{font-size:18px}
+.inspecting #page article{padding-top:14px}
+.inspecting .meta{flex-wrap:wrap;gap:6px}
+.inspecting .cat{max-width:49%}
+.inspecting .date{font-size:12px}
+.inspecting .toolbox{gap:0}
+.inspecting #mapHeader{padding:42px 15px 20px;gap:7px}
+.inspecting #mapHeader h2{font-size:24px;white-space:nowrap}
+.inspecting #mapFooter{gap:5px;padding:8px 10px;flex-wrap:wrap}
+.inspecting #mapFooter button{font-size:12px}
+.inspecting #legend{font-size:11px}
+.inspecting #filter{width:125px}
+.inspecting .mapSearch{gap:4px}
+#backMap{margin:34px var(--pad) 4px;color:var(--green);font-size:13px;font-weight:540;padding:7px 0;justify-content:flex-start}
+#backMap kbd{margin-left:3px}
+#backMap:hover{background:none;text-decoration:underline}
+.mapLesson.inspected{background:var(--wash);outline:2px solid var(--accent);outline-offset:1px}
+.mapLesson strong{text-align:left}
+@media(max-width:1040px){
+ .inspecting #mapHeader h2{font-size:21px}
+ .inspecting #filter{width:94px}
+ .inspecting #groupMode{padding-inline:7px;font-size:12px}
+}
+.sourceLine{display:flex;align-items:center;gap:6px;font-size:12.5px;line-height:1.55;color:#777970;margin:18px 0 2px;text-align:left;overflow-wrap:anywhere}
+.sourceLine b{font-weight:600;color:#555c52}
+.sourceLine:hover{background:none;text-decoration:underline}
+.sourceLine svg{flex-shrink:0}
+#reader{--tone:#356249;--pale:#e7efe4;position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;outline:0;background:#fcfcf8;color:#23372c}
+#reader[data-mode=explore]{--tone:#875327;--pale:#f4e8d8;background:#fdfaf5;color:#352d24}
+.readHead,.readFoot,.readHead>div,.readMarks,.adopted{display:flex;align-items:center;justify-content:center;gap:12px}
+.readHead,.readFoot{flex:none;padding:34px 30px 16px}
+.readHead{position:relative}
+.readHead>div{border:1px solid #e8e5da;background:#f5f4ee;padding:4px;gap:4px;border-radius:14px}
+.readHead button,.readFoot button,.readContent button.primary{padding:0 15px;height:38px;gap:10px;font-weight:540;color:#697069;font-size:13.5px;border-radius:10px}
+.readHead button[aria-pressed=true]{color:var(--tone);background:#fff;box-shadow:0 1px 5px #31221414}
+.readHead .closeRead{position:absolute;right:26px}
+.readScroll{overflow:auto;min-height:0;flex:1;display:flex}
+.readContent{width:min(78vw,750px);margin:auto;text-align:center;padding:35px 0 52px;overflow-wrap:anywhere}
+.readOver{font-size:12px;color:var(--tone);font-weight:630;letter-spacing:1.5px;text-transform:uppercase}
+.readOver span{margin-inline:5px}
+.readMarks{margin:17px auto 36px;gap:6px}
+.readMarks i{width:22px;height:3px;border-radius:2px;background:var(--pale)}
+.readMarks .here{background:var(--tone)}
+.readContent h2{font:600 clamp(36px,4.25vw,61px)/1.12 var(--serif);letter-spacing:-1.6px;margin:0 auto 25px;text-wrap:balance;white-space:pre-wrap}
+.readContent>p{font:400 clamp(21px,2vw,29px)/1.5 var(--serif);max-width:670px;letter-spacing:-.3px;color:inherit;opacity:.82;margin:auto;white-space:pre-wrap;text-wrap:pretty}
+.readContent .sourceLine{margin:32px auto 0;font-size:14px;text-align:center;color:#756b5e}
+.readContent .sourceLine b{color:var(--tone)}
+.readFoot{padding:16px 30px clamp(35px,8vh,90px)}
+.readFoot button,.readContent button.primary{font-size:14px;min-width:108px;padding-inline:19px;height:43px;justify-content:space-between;border:1px solid #e3e1d7;background:#fff;color:var(--tone)}
+.readFoot .quiet{background:none;border-color:transparent;min-width:0}
+.readFoot button:hover{background:var(--pale)}
+.readFoot button.primary,.readContent button.primary{background:var(--tone);color:white;border-color:transparent}
+.readContent button.primary{margin:22px auto 0}
+.readFoot button.primary:hover{filter:brightness(1.12)}
+#reader button:disabled{opacity:.55}
+.readNotes,.adopted{margin:26px auto 0;color:var(--tone);font-size:13px;padding:7px 11px}
+.readExtra{border-top:1px solid #deded3;padding-top:22px;white-space:pre-wrap;margin:20px auto 0;max-width:590px;text-align:left;line-height:1.65;font-size:17px}
+.readEdit{text-align:left;width:min(78vw,690px)}
+.readEdit label{display:block;color:var(--tone);font-size:13px;font-weight:520;margin-top:27px}
+.readEdit textarea{font:400 23px/1.35 var(--serif);margin-top:10px;padding:9px 0;color:inherit;min-height:44px}
+.readEdit #ownTitle{font-size:35px;font-weight:600;letter-spacing:-.8px}
+.readEdit .sourceLine{margin-inline:0}
+.readEdit>p.editNote{font:13px/1.5 -apple-system;margin-top:12px;letter-spacing:0}
+@media(max-height:670px){.readHead{padding-top:26px}.readMarks{margin-bottom:20px}.readContent{padding:20px 0}.readFoot{padding-bottom:26px}}
+
+
+@media(max-width:1060px){
+ .inspecting .meta{gap:4px}
+ .inspecting .meta .cat{max-width:42%;padding-inline:7px}
+ .inspecting .toolbox button{width:29px;height:29px}
+}
+.readHead .refreshRead{position:absolute;left:26px;color:var(--tone)}
+.readHead .refreshRead::before{content:'↻';font-size:19px;font-weight:450;line-height:1}
+.readEdit #ownNote{font:400 17px/1.55 -apple-system}
+.readNotes{font-weight:550}
+.readExtra{max-width:620px;line-height:1.55}
+@media(max-height:700px){.readContent:has(.readExtra){padding:8px 0}.readContent:has(.readExtra) h2{font-size:34px;margin-bottom:12px}.readContent:has(.readExtra) .readMarks{margin-bottom:14px}.readContent:has(.readExtra) .sourceLine,.readNotes{margin-top:14px}.readExtra{margin-top:12px;padding-top:12px}}

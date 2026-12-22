@@ -1,0 +1,93 @@
+/* Move within a branch without interrupting map navigation. */
+#mapSelect{display:flex;align-items:center;gap:7px;white-space:nowrap;color:var(--green);font-size:13px;font-weight:550}
+#mapSelect button{border:1px solid #dfe3d9;padding:8px 11px;background:#fffefa}
+#mapSelect button:hover{background:#edf3e9}
+#markCount{margin-right:5px}
+#mapSelect #markMove{background:var(--green);color:white}
+#markMove kbd{letter-spacing:0;font-size:11px}
+.marking #groupMode{display:none}
+#lessonRail .mapLesson{display:flex;gap:9px;justify-content:flex-start;cursor:grab;padding:11px 12px}
+.mapLesson strong{flex:1}
+.grip{width:9px;height:15px;flex-shrink:0;background:radial-gradient(circle,#969c93 1.15px,transparent 1.5px) 0 0/4.5px 5px;opacity:.65}
+.mapLesson:hover .grip{opacity:1}
+.marking .mapLesson .grip{height:16px;width:16px;border:1px solid #adb9ab;border-radius:4px;background:white;opacity:1}
+#lessonRail .mapLesson[aria-pressed=true]{background:var(--wash);border-color:var(--accent)}
+.mapLesson[aria-pressed=true] .grip{background:var(--accent);border-color:var(--accent);color:white}
+.mapLesson[aria-pressed=true] .grip:before{content:'✓';font-weight:600;font-size:12px}
+.carrying,.carrying *{cursor:grabbing!important}
+.carrying #tree button{transition:none;transform:none}
+.inHand{opacity:.42}
+#branchRail .extraTarget .branch{display:flex;width:100%;align-items:center;background:#fffffc;border:1px dashed var(--accent);border-radius:13px;color:var(--accent)}
+.carrying #branchRail .branch.dropHere{background:var(--accent);color:white;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--accent)}
+#mapGhost{position:fixed;top:0;left:0;pointer-events:none;z-index:20;display:flex;align-items:center;gap:9px;max-width:275px;color:#294a37;background:#fffefa;border:1px solid #d3ddce;box-shadow:0 8px 24px #17291524;padding:12px 16px;border-radius:11px}
+#mapGhost.hasTarget{color:#fff;background:var(--green);border-color:var(--green)}
+#mapGhost b{font-weight:550}
+@media(max-width:1020px){#mapSelect{gap:4px;font-size:12px}#mapSelect button{padding-inline:7px}.marking #filter{width:100px}}
+
+/* Browse uses the same canvas and paper tones as Home. */
+#home.landing{position:fixed;inset:0;grid-area:auto;z-index:11}
+/* Match the centered diary sheet and its single search column. */
+body.browsing{
+ --pad:clamp(30px,4.2vw,80px);
+ grid-template-columns:1fr var(--indexWidth) minmax(0,calc(min(100%,var(--sheet) + 360px) - var(--indexWidth))) 1fr
+}
+.browsing #library{grid-area:2/2;border-radius:20px 0 0 20px}
+.browsing main{grid-area:2/3;border-radius:0 20px 20px 0}
+#lessonTabs{gap:2px;flex-shrink:0}
+#lessonTabs button{font-weight:520;white-space:nowrap;padding-inline:clamp(6px,.75vw,12px)}
+#lessonTabs .icon{padding:0;width:27px}
+#library .diaryFind{flex-shrink:0;gap:7px;padding-right:6px;min-height:38px}
+#library .diaryFind input{min-width:0;flex:1;outline:none}
+#library .diaryFind .icon{width:21px;height:26px}
+#library .diaryFind svg{width:16px;height:16px}
+#categoryFilter{gap:5px;height:26px;padding:0 5px;color:#52705a}
+#library #categoryFilter kbd{font-weight:550;padding:1px 3px}
+#appliedCategory{display:flex;align-items:center;margin:0 10px 12px;align-self:start;max-width:calc(100% - 20px);background:#eaf0e5;border-radius:9px;color:#32543e}
+#appliedCategory button:first-child{min-width:0;font-size:13px;font-weight:540;padding:7px 5px 7px 10px;gap:6px}
+#appliedCategory button:first-child svg:first-child{color:var(--accent)}
+#appliedCategory .icon{width:27px;height:28px}
+#appliedCategory .icon svg{width:15px}
+#lessonCategories{display:flex;flex-direction:column;flex:1;min-height:0}
+#cats{flex:1;overflow:auto;min-height:0;padding:0 0 10px}
+#cats p{padding:0 12px;color:#727b71}
+.filterRow{display:flex;align-items:center;gap:3px;margin:2px 0}
+.filterRow>button:first-child{padding:12px 10px;gap:10px;flex:1;min-width:0;border-radius:10px;text-align:left;justify-content:start;font-size:14px;font-weight:510}
+.filterRow .picked{background:#eaf0e5;color:#204e3a}
+.filterRow i{color:var(--accent)}
+.filterRow small{margin-left:auto;color:#758372}
+.filterRow .icon{color:#7b877c;width:26px}
+#libraryTools,#createFilter{display:flex;flex-shrink:0;align-items:center;gap:6px;border-top:1px solid var(--line);margin:0 8px;padding:8px 4px;min-height:48px;color:#536851;font-size:13px}
+#libraryTools #selectRows{border:0;font-size:13px;padding:7px}
+#libraryTools{gap:3px;padding-inline:0;margin-inline:5px}
+#libraryTools #resultCount{color:#737f70;margin-inline:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#libraryMap{color:var(--green);font-weight:550;white-space:nowrap;padding:7px 5px;gap:6px;flex-shrink:0}
+#libraryMap svg{width:16px;height:16px}
+.browsing #readingNav [data-act="map"]{display:none}
+@media(max-width:1250px){
+ #libraryTools #resultCount{position:absolute;clip-path:inset(50%);width:1px;height:1px}
+ #libraryMap{margin-right:auto}
+}
+#libraryTools .icon{width:26px}
+#createFilter{font-weight:520;border-radius:0;justify-content:start}
+.browsing #selectionBar{margin-inline:2px}
+.browsing #list{padding:0 0 10px;scroll-padding:4px}
+.browsing .lesson{padding:16px 14px 16px 28px;border-radius:12px;margin:1px 0}
+.browsing .lesson+.lesson:before{display:none}
+.browsing .lesson.selected{background:#eaf0e5;box-shadow:none}
+.browsing .lesson .flag{position:absolute;left:11px;top:21px;width:9px;height:10px;justify-content:center}
+.browsing .flag .dot{width:7px;height:7px;opacity:.8}
+.browsing .lesson h3{margin:0;font:560 15px/1.36 -apple-system;letter-spacing:-.35px;color:#2c4033}
+.browsing .lesson.selected h3{color:#1f4633}
+.browsing .preview{margin-top:5px;-webkit-line-clamp:2;font:400 14px/1.5 -apple-system;color:#606a60}
+.browsing .lesson[aria-pressed] .flag{display:none}
+.browsing #bookplate:empty{padding:0}
+.browsing .cat{background:none;padding-left:0;border-radius:6px;font-size:13px}
+.browsing .cat:hover{background:var(--wash)}
+.browsing .date{font-size:12.5px}
+@media(max-width:1110px){
+ #lessonTabs button{padding-inline:6px;font-size:12.5px}
+ #lessonTabs{padding-inline:3px}
+ .browsing .meta{gap:6px;flex-wrap:wrap}
+ .browsing .toolbox{gap:1px}
+}
+@media(prefers-reduced-motion:reduce){button,.node button{transition:none!important}.node button:hover{transform:none}}

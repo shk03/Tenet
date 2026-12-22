@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>adichie</key>
+	<string>https://www.ted.com/talks/chimamanda_ngozi_adichie_the_danger_of_a_single_story</string>
+	<key>aurelius</key>
+	<string>https://gutenberg.org/ebooks/2680</string>
+	<key>bezos</key>
+	<string>https://www.princeton.edu/news/2010/05/30/2010-baccalaureate-remarks</string>
+	<key>buffett</key>
+	<string>https://www.berkshirehathaway.com/letters/letters.html</string>
+	<key>carnegie</key>
+	<string>https://www.simonandschuster.com/books/How-to-Win-Friends-and-Influence-People/Dale-Carnegie/Dale-Carnegie-Books/9781982171452</string>
+	<key>clear</key>
+	<string>https://jamesclear.com/atomic-habits-summary</string>
+	<key>confucius</key>
+	<string>https://www.gutenberg.org/cache/epub/3330/pg3330.html</string>
+	<key>dalio</key>
+	<string>https://www.principles.com/principles/293e8e16-fbaa-48e8-893d-09943a91465f</string>
+	<key>emerson</key>
+	<string>https://www.gutenberg.org/ebooks/2944</string>
+	<key>epictetus</key>
+	<string>https://classics.mit.edu/Epictetus/epicench.html</string>
+	<key>federer</key>
+	<string>https://home.dartmouth.edu/news/2024/06/2024-commencement-address-roger-federer</string>
+	<key>feynman</key>
+	<string>https://calteches.library.caltech.edu/51/2/CargoCult.htm</string>
+	<key>franklin</key>
+	<string>https://www.gutenberg.org/cache/epub/148/pg148.html</string>
+	<key>graham</key>
+	<string>https://paulgraham.com/greatwork.html</string>
+	<key>jobs</key>
+	<string>https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says</string>
+	<key>kahneman</key>
+	<string>https://catalogue.miuc.org/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=24</string>
+	<key>laozi</key>
+	<string>https://www.gutenberg.org/ebooks/23974</string>
+	<key>michelle</key>
+	<string>https://obamawhitehouse.archives.gov/the-press-office/2015/05/09/remarks-first-lady-tuskegee-university-commencement-address</string>
+	<key>munger</key>
+	<string>https://fs.blog/great-talks/psychology-human-misjudgment/</string>
+	<key>obama</key>
+	<string>https://obamawhitehouse.archives.gov/the-press-office/2016/05/07/remarks-president-howard-university-commencement-ceremony</string>
+	<key>oprah</key>
+	<string>https://news.stanford.edu/stories/2008/06/oprah-winfrey-addresses-stanford-class-2008</string>
+	<key>rowling</key>
+	<string>https://news.harvard.edu/gazette/story/2008/06/text-of-j-k-rowling-speech/</string>
+	<key>sandberg</key>
+	<string>https://news.berkeley.edu/2016/05/16/sheryl-sandberg-2016-commencement-address/</string>
+	<key>suntzu</key>
+	<string>https://www.gutenberg.org/files/132/132-h/132-h.htm</string>
+	<key>thoreau</key>
+	<string>https://www.gutenberg.org/ebooks/205</string>
+</dict>
+</plist>
