@@ -4,9 +4,22 @@
 
 Tenet is a keyboard-first diary and lesson book for macOS. Write a few lines while an experience is fresh. When you notice a lesson worth keeping, give it a page of its own. Tenet brings those pages back in small daily selections.
 
-[Download for Mac](https://github.com/shk03/Tenet/releases/latest/download/Tenet-Mac.zip) · [Watch the 36-second keyboard tour](https://github.com/shk03/Tenet/releases/latest/download/Tenet-Keyboard-Tour.mp4) · [Full user guide](work/Tenet/README.md)
+[Download for Mac](https://github.com/shk03/Tenet/releases/latest/download/Tenet-Mac.zip) · [Keyboard shortcuts](#keyboard-essentials) · [Full user guide](work/Tenet/README.md)
+
+## A 36-second keyboard tour
+
+Follow one idea from a diary entry to a daily reminder. Each shortcut appears on screen as you go.
+
+https://github.com/user-attachments/assets/7343e6b4-e766-4617-88e9-10d5a342758e
+
+[Download the video (MP4, 2.1 MB)](https://github.com/shk03/Tenet/releases/latest/download/Tenet-Keyboard-Tour.mp4)
+
+<details>
+<summary>View the Home screen</summary>
 
 ![Tenet Home with Daily lessons, Explore new lessons, and keyboard shortcuts for writing and searching both notebooks](docs/home.png)
+
+</details>
 
 ## From a diary entry to a daily reminder
 
